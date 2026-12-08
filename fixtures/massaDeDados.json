@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Notebook de teste",
+    "description": "Produto do cenário de carga",
+    "categoryId": 2,
+    "price": 2599.9,
+    "stock": 20
+  },
+  {
+    "name": "Teclado de teste",
+    "description": "Produto do cenário de carga",
+    "categoryId": 4,
+    "price": 149.9,
+    "stock": 40
+  },
+  {
+    "name": "Fone de teste",
+    "description": "Produto do cenário de carga",
+    "categoryId": 8,
+    "price": 89.9,
+    "stock": 30
+  }
+]
